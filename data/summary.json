@@ -1,0 +1,65 @@
+{
+  "generatedAt": "2026-06-24T21:23:36.348Z",
+  "rawListingCount": 10145,
+  "scoredPropertyCount": 10143,
+  "benchmarkPointCount": 7004,
+  "scrapedAtMin": "2026-06-16T10:08:23.930Z",
+  "scrapedAtMax": "2026-06-24T21:22:48.987Z",
+  "prefectureCounts": {
+    "大阪府": 6599,
+    "兵庫県": 836,
+    "京都府": 874,
+    "滋賀県": 802,
+    "奈良県": 667,
+    "和歌山県": 365
+  },
+  "kindCounts": {
+    "land": 4789,
+    "house": 5354
+  },
+  "ownershipCounts": {
+    "freehold": 10078,
+    "leasehold": 60,
+    "unknown": 5
+  },
+  "ownershipSourceCounts": {
+    "suumo": 10138,
+    "homes": 0,
+    "municipality": 0,
+    "registry": 0,
+    "unknown": 5
+  },
+  "rebuildPermissionCounts": {
+    "yes": 26,
+    "no": 157,
+    "conditional": 845,
+    "unknown": 9115
+  },
+  "rebuildSourceCounts": {
+    "suumo": 1026,
+    "homes": 2,
+    "municipality": 0,
+    "registry": 0,
+    "unknown": 9115
+  },
+  "roadAccessCounts": {
+    "good": 316,
+    "standard": 518,
+    "caution": 868,
+    "problem": 157,
+    "unknown": 8284
+  },
+  "roadAccessSourceCounts": {
+    "suumo": 1852,
+    "homes": 7,
+    "municipality": 0,
+    "registry": 0,
+    "unknown": 8284
+  },
+  "sourceCounts": {
+    "suumo": 10138,
+    "homes": 7
+  },
+  "mergedSourceCount": 2,
+  "duplicateRawListingCount": 0
+}
